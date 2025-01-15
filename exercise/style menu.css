@@ -1,0 +1,178 @@
+/* style menu.css */
+
+/* General Styles */
+body {
+ font-family: 'Arial', sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: #f7f7f7;
+ color: #333;
+ line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+ text-align: center;
+ color: #2c3e50;
+}
+
+h1 {
+ margin-top: 20px;
+ font-size: 2.5rem;
+ color: #d35400;
+}
+
+h2 {
+ margin-top: 40px;
+ font-size: 2rem;
+}
+
+h3 {
+ margin-top: 20px;
+ font-size: 1.5rem;
+}
+
+h4 {
+ margin-top: 30px;
+ font-style: italic;
+ color: #16a085;
+}
+
+a {
+ text-decoration: none;
+ color: #2980b9;
+}
+
+a:hover {
+ color: #e74c3c;
+}
+
+ul {
+ list-style-type: none;
+ padding: 0;
+ text-align: center;
+}
+
+ul li {
+ display: inline;
+ margin: 0 15px;
+}
+
+ul li a {
+ padding: 8px 15px;
+ background: #2980b9;
+ color: #fff;
+ border-radius: 5px;
+}
+
+ul li a:hover {
+ background: #3498db;
+}
+
+/* Image */
+img {
+ display: block;
+ margin: 20px auto;
+ border-radius: 10px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Ordered and Unordered Lists */
+ol, ul {
+ margin: 20px auto;
+ padding: 0 20px;
+ max-width: 600px;
+ font-size: 1rem;
+}
+
+ol li, ul li {
+ margin: 10px 0;
+}
+
+/* Table */
+table {
+ margin: 20px auto;
+ border-collapse: collapse;
+ width: 80%;
+ max-width: 800px;
+ background: #fff;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ border-radius: 5px;
+ overflow: hidden;
+}
+
+table th, table td {
+ padding: 10px;
+ text-align: center;
+ border: 1px solid #ddd;
+}
+
+table th {
+ background-color: #2980b9;
+ color: #fff;
+}
+
+table tr:nth-child(even) {
+ background-color: #f2f2f2;
+}
+
+/* Form */
+form {
+ margin: 20px auto;
+ max-width: 600px;
+ background: #fff;
+ padding: 20px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ border-radius: 5px;
+}
+
+form label {
+ display: block;
+ margin-bottom: 10px;
+ font-weight: bold;
+}
+
+form input[type="text"], 
+form textarea {
+ width: 100%;
+ padding: 10px;
+ margin-bottom: 20px;
+ border: 1px solid #ddd;
+ border-radius: 5px;
+ font-size: 1rem;
+}
+
+form input[type="submit"], 
+form input[type="reset"] {
+ padding: 10px 20px;
+ border: none;
+ border-radius: 5px;
+ font-size: 1rem;
+ cursor: pointer;
+ color: #fff;
+ background-color: #16a085;
+}
+
+form input[type="submit"]:hover {
+ background-color: #1abc9c;
+}
+
+form input[type="reset"]:hover {
+ background-color: #e74c3c;
+}
+
+/* Scroll-to-Top Link */
+ul a {
+ display: inline-block;
+ margin-top: 20px;
+ font-size: 1rem;
+ color: #16a085;
+ background-color: #f7f7f7;
+ padding: 10px 15px;
+ border-radius: 5px;
+ border: 1px solid #16a085;
+}
+
+ul a:hover {
+ background-color: #16a085;
+ color: #fff;
+}

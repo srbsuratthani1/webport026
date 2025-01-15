@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+   <h1>แบบฟร์อมลงทะเบียนศิษย์เก่า IT</h1> 
+   <br/>
+   <label for="name">ชื่อสกุล:</label>
+   <input type="text" name="name"/>
+   <br/>
+   <label for="Studentid">รหัสนักศึกษา:</label>
+   <input type="text" name="Studentid"/>
+   <br/>
+   <label for="gender">เพศ</label>
+   <input type="radio" name="gardent" value="1"/>ชาย
+   <input type="radio" name="gardent" value="2"/>หญิง
+   <input type="radio" name="gardent" value="3"/>อื่นๆ
+   <br/>
+   <label for="yaer">ปีการศึกษาเข้าศึกษา:</label>
+   <input type="number" name="yaer"/>   
+   <br/><br/>
+   <label for="address">ที่อยู่:</label>   
+   <textarea name="addresscols="30" rows="5"></textarea>
+   <br/>
+   <label for="email">อีเมล:</label>
+   <input type="text" name="email"/> 
+   <br/>
+   <label for="phone">เบอร์โทรติดต่อ:</label>
+   <input type="number" name="phone"/>
+   <br/>
+    <label for="course">ชื่อหลักสูตร</label>
+    <select name="course">
+        <option value="."></option>
+        <option value="IT">IT</option>
+        <option value="IS">IS</option>
+    </select>
+    <br/>
+   <label for="jop">อาชีพปัจจุบัน:</label>
+   <input type="text" name="jop"/>
+   <br/><br/>
+   <label for="company">สถานที่ทำงาน:</label>   
+   <textarea name="company"30" rows="5" ></textarea>
+   <br/>
+   <label for="่job">ประเภทงานที่ทำ</label>
+    <select name="job">
+        <option value="."></option>
+        <option value="WEB DEVELOPER">WED DEVELOPER</option>
+        <option value="SA">SA</option>
+        <option value="GRAPHIC DESIGN">GRAPHIC DESIGN</option>
+        <option value="DIGITAL MARKETING">DIGITAL MARKETING</option>
+    </select>
+    <br/>
+    <label for="picture">อัปโหลดรูปถ่าย</label>
+    <input type="file" name="picture" accept="image/*">
+    <br/>
+    <button type="submit">บันทึกข้อมูล </button>
+
+</body>
+</html>

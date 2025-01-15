@@ -1,0 +1,81 @@
+/***************** Flexbox ************/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color:rgb(0, 0, 0);
+  background-color:rgb(248, 215, 148); /* Secondary color */
+}
+.menuBox li {
+  display: inline;
+  margin-right: 10px;
+  width:20px;
+  height:20px;
+ }
+ 
+ .logoBox{
+ }
+ 
+ .header{
+  background-color:rgb(246, 246, 246);
+  
+  border: 3px solid black;
+  margin: 10px auto;
+  padding: 10px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+ }
+
+ 
+ .Head{
+  display: flex;           /* ใช้ Flexbox */
+  justify-content: center; /* จัดให้อยู่ตรงกลางแนวนอน */
+  align-items: center;     /* จัดให้อยู่ตรงกลางแนวตั้ง */
+     height: auto;           /* กำหนดความสูงของกล่อง */
+     width: auto;            /* กำหนดความกว้างของกล่อง */
+ }
+ .Image{
+  display: flex;
+  border: 3px solid black; /*กรอบ*/
+  margin: 2px auto; /*ความห่างของคลาสนี้กับคลาสข้างบน*/
+  padding: 10px; /*เพิ่มระยะห่างระหว่างเนื้อหา*/
+  width: 90%;
+  height: 100%;
+  display: flex; /*เปลี่ยงองค์ประกอบให้เรียงแนวตั้ง*/
+  justify-content: space-between; /*เว้นระยะห่างเท่ากับขนาดจอ*/
+  align-items: center; /*ใช้จัดตำแหน่งองค์ประกอบรูป*/
+  flex-wrap: wrap; /* เวลาย่อหน้าจอทำให้องค์ประกอบไม่เกินหน้าจอ */
+ }
+ .Image p {
+  color: #363636;
+ }
+ .Image h4 {
+  color: #363636;
+ }
+ .card {
+  border: 1px solid white;
+  padding: 10px;
+  width: calc(25% - 20px); /* ทำให้แต่ละการ์ดกว้าง 1/4 */
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.Head2 img {
+  display: block; /* ทำให้รูปภาพเป็นบล็อกเพื่อให้ง่ายต่อการจัดศูนย์ */
+  margin: 0 auto; /* จัดให้อยู่กึ่งกลางในแนวนอน */
+  width: 200px; /* กำหนดความกว้างรูปภาพ */
+  height: auto; /* คงสัดส่วนรูป */
+  border: 3px solid black; /* เพิ่มขอบ */
+  margin-bottom: 15px;
+}
+.card1
